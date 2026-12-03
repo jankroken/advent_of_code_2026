@@ -36,3 +36,10 @@ module aoc.Day2
         printfn $"Sorted: {sortedProgram |> List.toArray |> (fun cs -> System.String(cs)) }"
         printfn $"Answer 2: {answer2}"
 
+        let answer2b =
+            let m = program |> List.min
+            let most = program.Length * 6
+            let i = prio |> Array.findIndex (fun c -> c = 'o')
+            printfn $"m={m} i={i}"
+            most
+        printfn $"Answer 2 (b) = {answer2b}"
