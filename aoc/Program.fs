@@ -10,7 +10,8 @@ module Program =
         // let input2 = File.ReadAllLines "/Users/jan/advent_of_code_2026/input2.txt"
         // let input3 = File.ReadAllLines "/Users/jan/advent_of_code_2026/input3.txt"
         // let input4 = File.ReadAllLines "/Users/jan/advent_of_code_2026/input4.txt"
-        let input5 = File.ReadAllLines "/Users/jan/advent_of_code_2026/input5.txt"
-        Day5.tasks input5
+        // let input5 = File.ReadAllLines "/Users/jan/advent_of_code_2026/input5.txt"
+        let input6 = File.ReadAllLines "/Users/jan/advent_of_code_2026/input6.txt"
+        Day6.tasks input6
             
         0
